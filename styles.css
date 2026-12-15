@@ -68,6 +68,13 @@ body {
   outline-offset: 3px;
 }
 
+/* Current page in the nav (use <span class="nav nav-current"> — not a link) */
+.nav-current {
+  background-color: #0f766e;
+  color: #dbeafe;
+  cursor: default;
+}
+
 /* ----- Main page content ----- */
 .page {
   width: 90%;
