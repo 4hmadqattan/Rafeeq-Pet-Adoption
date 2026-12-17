@@ -301,11 +301,6 @@ th {
   display: block;
 }
 
-/* if the page is opened with no #pet in the link, show Luna */
-.details-page:not(:has(:target)) #luna {
-  display: block;
-}
-
 .detail-card h2 {
   color: #0f766e;
   margin-top: 0;
@@ -340,12 +335,6 @@ th {
   margin: 10px;
 }
 
-/* spacing fix: text -> button -> back link (change these numbers to adjust) */
-.detail-card .pet-bio {
-  margin: 10px 10px 30px;      /* space between the bio and the button */
-  line-height: 1.6;
-}
-
 .detail-card .adopt-row {
   margin: 0 10px 24px;         /* space between the button and the back link */
 }
@@ -357,3 +346,6 @@ th {
 .detail-card .back-row {
   margin: 0 10px 5px;
 }
+.pick-message {
+  text-align: center;
+} 
