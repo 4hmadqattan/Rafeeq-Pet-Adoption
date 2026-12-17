@@ -357,8 +357,3 @@ th {
 .detail-card .back-row {
   margin: 0 10px 5px;
 }
-
-/* preview.html only: show every card at once */
-.preview-all .detail-card {
-  display: block;
-}
