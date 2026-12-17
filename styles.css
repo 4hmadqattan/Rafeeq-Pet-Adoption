@@ -281,3 +281,71 @@ th {
   margin: 10px;
   color: #0f766e;
 }
+/* ----- Pet details page (pet-details.html) — Part by Ahmad ----- */
+
+/* detail-card: one card per pet (new class, so .card and .pet-card are not changed) */
+.detail-card {
+  display: none;               /* hidden until its pet is clicked (#luna, #max ...) */
+  width: 400px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 2px solid #94a3b8;
+  border-radius: 15px;
+  box-shadow: 5px 5px 10px #94a3b8;
+  text-align: center;
+}
+
+/* show only the pet that was clicked in pets.html */
+.detail-card:target {
+  display: block;
+}
+
+.detail-card h2 {
+  color: #0f766e;
+  margin-top: 0;
+}
+
+.detail-card h3 {
+  color: #115e59;
+}
+
+/* photo: the pictures are square, so width and height are equal */
+.detail-card img {
+  width: 300px;
+  height: 300px;
+  margin-bottom: 15px;
+  background-color: #e2e8f0;
+  border: 2px solid #94a3b8;
+  border-radius: 15px;
+}
+
+/* the facts table (Type / Gender / Age / Breed) uses the shared table, th, td rules */
+.detail-card table {
+  margin: 10px 0;
+}
+
+.detail-card th,
+.detail-card td {
+  text-align: center;
+  padding: 8px;
+}
+
+.detail-card p {
+  margin: 10px;
+}
+
+.detail-card .adopt-row {
+  margin: 0 10px 24px;         /* space between the button and the back link */
+}
+
+.detail-card .adopt-row .btn {
+  display: inline-block;
+}
+
+.detail-card .back-row {
+  margin: 0 10px 5px;
+}
+.pick-message {
+  text-align: center;
+} 
